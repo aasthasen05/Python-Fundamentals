@@ -22,7 +22,7 @@ print("\n")
 # print("Symmetric difference update : ",s1,s2)
 # print("S1 update with S2 values & S2 : ")
 # s1.difference_update(s2)
-# print("Symmetric difference update : ",s1,s2)
+# print("Difference update : ",s1,s2)
 # print("\n")
 
 print(__doc__)
